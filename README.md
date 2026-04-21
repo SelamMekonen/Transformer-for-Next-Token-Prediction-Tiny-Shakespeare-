@@ -4,7 +4,7 @@ Got you — here’s a tighter, clean README that still looks legit without over
 
 # 📚 Transformer for Next-Token Prediction (Tiny Shakespeare)
 
-**Selam Zeray (sz3406)**
+**Selam Zeray**
 **Model:** Tiny Transformer (PyTorch)
 **Dataset:** Tiny Shakespeare
 **GitHub:** *[Add link]*
