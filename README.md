@@ -1,7 +1,3 @@
-Got you — here’s a tighter, clean README that still looks legit without overwhelming people:
-
----
-
 # 📚 Transformer for Next-Token Prediction (Tiny Shakespeare)
 
 **Selam Zeray**
@@ -93,11 +89,3 @@ python train.py
 
 AI tools were used for **learning, debugging, and analysis only**.
 All implementation is original.
-
----
-
-If you want a *slightly more impressive GitHub look*, I can add:
-
-* badges (PyTorch, Colab, etc.)
-* sample generated Shakespeare text (this one is 🔥 for recruiters)
-
