@@ -3,8 +3,6 @@
 **Selam Zeray**
 **Model:** Tiny Transformer (PyTorch)
 **Dataset:** Tiny Shakespeare
-**GitHub:** *[Add link]*
-
 ---
 
 ## 🚀 Overview
